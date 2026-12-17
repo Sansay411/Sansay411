@@ -1,0 +1,46 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-labelledby="title">
+  <title id="title">Sansay41</title>
+  <defs>
+    <linearGradient id="ink" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#0c0c0d"/>
+      <stop offset="1" stop-color="#242427"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".56" stop-color="#fff" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".24"/>
+    </linearGradient>
+    <path id="ripple" d="M460 252 C605 250 608 11 735 54 S890 245 1015 90"/>
+    <clipPath id="border"><rect width="960" height="240" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#border)">
+    <rect width="960" height="240" fill="url(#ink)"/>
+    <g stroke="url(#silver)" fill="none" stroke-width="1.5">
+      <use xlink:href="#ripple" transform="translate(0 -54)"/>
+      <use xlink:href="#ripple" transform="translate(3 -48)"/>
+      <use xlink:href="#ripple" transform="translate(6 -42)"/>
+      <use xlink:href="#ripple" transform="translate(9 -36)"/>
+      <use xlink:href="#ripple" transform="translate(12 -30)"/>
+      <use xlink:href="#ripple" transform="translate(15 -24)"/>
+      <use xlink:href="#ripple" transform="translate(18 -18)"/>
+      <use xlink:href="#ripple" transform="translate(21 -12)"/>
+      <use xlink:href="#ripple" transform="translate(24 -6)"/>
+      <use xlink:href="#ripple" transform="translate(27 0)"/>
+      <use xlink:href="#ripple" transform="translate(30 6)"/>
+      <use xlink:href="#ripple" transform="translate(33 12)"/>
+      <use xlink:href="#ripple" transform="translate(36 18)"/>
+      <use xlink:href="#ripple" transform="translate(39 24)"/>
+      <use xlink:href="#ripple" transform="translate(42 30)"/>
+      <use xlink:href="#ripple" transform="translate(45 36)"/>
+      <use xlink:href="#ripple" transform="translate(48 42)"/>
+      <use xlink:href="#ripple" transform="translate(51 48)"/>
+      <use xlink:href="#ripple" transform="translate(54 54)"/>
+      <use xlink:href="#ripple" transform="translate(57 60)"/>
+      <use xlink:href="#ripple" transform="translate(60 66)"/>
+      <use xlink:href="#ripple" transform="translate(63 72)"/>
+      <use xlink:href="#ripple" transform="translate(66 78)"/>
+      <use xlink:href="#ripple" transform="translate(69 84)"/>
+    </g>
+    <text x="58" y="155" fill="#fafafa" font-family="Arial, Helvetica, sans-serif" font-size="110" font-weight="700" letter-spacing="-6">Sansay<tspan fill="#bebec4">41</tspan></text>
+  </g>
+</svg>
