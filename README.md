@@ -20,7 +20,7 @@
 <img src="https://img.shields.io/badge/FOCUS-PERFORMANCE-111111?style=for-the-badge&logo=speedtest&logoColor=white" alt="Focus" />
 <img src="https://komarev.com/ghpvc/?username=Sansay411&label=PROFILE%20VIEWS&color=111111&style=for-the-badge" alt="Profile views" />
 
-<p><a href="https://sansaydev.cv/"><strong>Portfolio · sansaydev.cv</strong></a></p>
+<p><a href="https://sansaydev.cv/"><img src="assets/portfolio.svg" alt="Portfolio: sansaydev.cv" width="198" height="28" /></a></p>
 
 </div>
 
@@ -127,9 +127,8 @@ Current mission:
 
 <div align="center">
   <a href="https://github.com/Sansay411?tab=overview">
-    <img width="94%" src="assets/contributions.svg" alt="Contribution activity over the last 31 days (snapshot)" />
+    <img width="94%" src="assets/contributions.svg" alt="Contribution activity, 31-day snapshot. Open live activity on GitHub." />
   </a>
-  <p><sub><a href="https://github.com/Sansay411?tab=overview">Live activity on GitHub</a></sub></p>
 </div>
 
 ---
