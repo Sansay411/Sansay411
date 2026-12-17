@@ -20,6 +20,8 @@
 <img src="https://img.shields.io/badge/FOCUS-PERFORMANCE-111111?style=for-the-badge&logo=speedtest&logoColor=white" alt="Focus" />
 <img src="https://komarev.com/ghpvc/?username=Sansay411&label=PROFILE%20VIEWS&color=111111&style=for-the-badge" alt="Profile views" />
 
+<p><a href="https://sansaydev.cv/"><strong>Portfolio · sansaydev.cv</strong></a></p>
+
 </div>
 
 ---
@@ -124,11 +126,10 @@ Current mission:
 </div>
 
 <div align="center">
-  <img
-    width="94%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Sansay411&bg_color=000000&color=ffffff&line=b0b0b0&point=ffffff&area=true&hide_border=true"
-    alt="Contribution graph"
-  />
+  <a href="https://github.com/Sansay411?tab=overview">
+    <img width="94%" src="assets/contributions.svg" alt="Contribution activity over the last 31 days (snapshot)" />
+  </a>
+  <p><sub><a href="https://github.com/Sansay411?tab=overview">Live activity on GitHub</a></sub></p>
 </div>
 
 ---
